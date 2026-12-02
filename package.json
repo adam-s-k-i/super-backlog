@@ -57,6 +57,6 @@
     "katex": "^0.18.2"
   },
   "dependencies": {
-    "cross-spawn": "^7.0.6"
+    "cross-spawn": "^8.0.0"
   }
 }
