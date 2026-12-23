@@ -34,10 +34,10 @@
   "devDependencies": {
     "@types/cross-spawn": "^6.0.6",
     "@types/node": "^26.6.11",
-    "backlog.md": "^1.57.4",
+    "backlog.md": "^2.0.0",
     "cspell": "^10.6.0",
     "happy-dom": "21.0.4",
-    "markdownlint-cli2": "^0.24.2",
+    "markdownlint-cli2": "^0.25.0",
     "super-backlog": "file:.",
     "typescript": "^7.0.2",
     "vitepress": "^1.6.4",
